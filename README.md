@@ -1,20 +1,39 @@
 # Hi, I'm artaprem-boop 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Security+Researcher+%7C+Bug+Bounty+Hunter;Building+on+Dogecoin;Hunting+bugs+in+Bitcoin-ecosystem+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Bug+Bounty+Hunter;Smart+Contracts+%26+Web+Security;33+Verified+Findings+%C2%B7+Fractal+Bitcoin" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=artaprem-boop&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-Security researcher and builder — I hunt bugs in Bitcoin-ecosystem code and build tools around Dogecoin.
+Bug bounty hunter and security researcher — I hunt bugs in Bitcoin-ecosystem code, smart contracts and web apps. Every finding is proven with a runnable proof-of-concept before it is reported.
 
-## 🔒 Security research
+🔍 **Currently hunting:** Fractal Bitcoin · Intigriti programs
 
-- **Fractal Bitcoin** — 33 verified findings across 6 audit rounds (node, ord fork, BRC-20 indexer, InSwap, stake-indexer), each proven with a runnable proof-of-concept
-- **Intigriti** — researcher `bsdanym`
-- **YesWeHack** — hunter `BasedAnym`
+## 🏆 Bug Bounty Highlights
+
+| Program | Finding | Severity |
+| --- | --- | --- |
+| **Fractal Bitcoin** | 33 verified findings across 6 audit rounds (node, ord fork, BRC-20 indexer, InSwap, stake-indexer) | Medium · Low |
+| **Safe** | `SafeWebAuthnSignerSingleton` as Safe owner lets anyone drain the Safe with no keys | High |
+| **Allegro** (Intigriti) | Per-user purchase quantity limit not enforced server-side | Medium (CVSS 5.3) |
+| **DataDome** (YesWeHack) | Captcha page renders any caller-supplied URL in a full-screen iframe | Medium (CVSS 5.9) |
+| **Paraloom** | `BridgeState.total_withdrawn` never updated — withdrawal accounting reads 0 forever | Low |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Intigriti-researcher%20bsdanym-0090FF?style=for-the-badge" alt="Intigriti" />
+  <img src="https://img.shields.io/badge/YesWeHack-hunter%20BasedAnym-E4002B?style=for-the-badge" alt="YesWeHack" />
+  <img src="https://img.shields.io/badge/Fractal%20Bitcoin-33%20findings-F7931A?style=for-the-badge" alt="Fractal Bitcoin" />
+</p>
+
+## 🎯 What I hunt
+
+- **Smart contracts** — access control, accounting desync, underflows, missing auth (Solidity, Rust, Go)
+- **Web & API security** — auth bypass, IDOR, business-logic flaws, SSRF
+- **Bitcoin ecosystem** — BRC-20, ord, indexers, DLCs, merged mining
+- **Method** — read the code at a pinned commit, reproduce it with a PoC, report it to the project's own template. No scanner-only claims, no inflated severity.
 
 ## 🐶 Building
 
@@ -33,14 +52,16 @@ Security researcher and builder — I hunt bugs in Bitcoin-ecosystem code and bu
 ## 🛠️ Tech & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Bitcoin-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Bitcoin" />
-  <img src="https://img.shields.io/badge/Dogecoin-C2A633?style=for-the-badge&logo=dogecoin&logoColor=white" alt="Dogecoin" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white" alt="Solidity" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Bitcoin-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Bitcoin" />
+  <img src="https://img.shields.io/badge/Dogecoin-C2A633?style=for-the-badge&logo=dogecoin&logoColor=white" alt="Dogecoin" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
