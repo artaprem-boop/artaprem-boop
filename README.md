@@ -1,4 +1,6 @@
-# Hi, I'm artaprem-boop 👋
+<p align="center">
+  <img src="banner.svg" alt="artaprem-boop — Bug Bounty Hunter // Security Researcher" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Bug+Bounty+Hunter;Smart+Contracts+%26+Web+Security;33+Verified+Findings+%C2%B7+Fractal+Bitcoin" alt="Typing SVG" />
@@ -8,9 +10,16 @@
   <img src="https://komarev.com/ghpvc/?username=artaprem-boop&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
+<p align="center"><em>No scanner-only claims. No inflated severity. Every finding proven with a runnable PoC.</em></p>
+
 Bug bounty hunter and security researcher — I hunt bugs in Bitcoin-ecosystem code, smart contracts and web apps. Every finding is proven with a runnable proof-of-concept before it is reported.
 
-🔍 **Currently hunting:** Fractal Bitcoin · Intigriti programs
+## 🔭 Currently
+
+- 🏹 Hunting bugs on **Fractal Bitcoin** and **Intigriti** programs
+- 🐶 Building a standalone, generic Dogecoin web wallet
+- 🏆 Competing in prediction & build bounties on make.fun as `@techid`
+- 🎓 University student — OOP (C++) and Big Data analysis coursework
 
 ## 🏆 Bug Bounty Highlights
 
@@ -33,7 +42,11 @@ Bug bounty hunter and security researcher — I hunt bugs in Bitcoin-ecosystem c
 - **Smart contracts** — access control, accounting desync, underflows, missing auth (Solidity, Rust, Go)
 - **Web & API security** — auth bypass, IDOR, business-logic flaws, SSRF
 - **Bitcoin ecosystem** — BRC-20, ord, indexers, DLCs, merged mining
-- **Method** — read the code at a pinned commit, reproduce it with a PoC, report it to the project's own template. No scanner-only claims, no inflated severity.
+- **Method** — read the code at a pinned commit, reproduce it with a PoC, report it to the project's own template. One report = one bug. Stop once proof is sufficient.
+
+## 💬 Ask me about
+
+Smart-contract auditing · Web & API security · Bitcoin ecosystem · BRC-20 · DLCs · Bug bounty methodology
 
 ## 🐶 Building
 
@@ -70,6 +83,8 @@ Bug bounty hunter and security researcher — I hunt bugs in Bitcoin-ecosystem c
 - University student, Indonesia
 - Focus: Bitcoin & Dogecoin, BRC-20, DLCs, smart-contract and web security
 
-## 🔗 Find me
+## 📫 Connect with me
 
-- 𝕏 [@basedcrrypto](https://x.com/basedcrrypto)
+<p align="center">
+  <a href="https://x.com/basedcrrypto"><img src="https://img.shields.io/badge/X-@basedcrrypto-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @basedcrrypto" /></a>
+</p>
