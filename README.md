@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="artaprem-boop — Bug Bounty Hunter // Security Researcher" width="100%" />
+  <img src="banner.png" alt="artaprem-boop — Bug Bounty Hunter" width="100%" />
 </p>
 
 <p align="center">
@@ -61,6 +61,9 @@ Smart-contract auditing · Web & API security · Bitcoin ecosystem · BRC-20 · 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=artaprem-boop&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=artaprem-boop&theme=radical" alt="Profile Details" />
+</p>
 
 ## 🛠️ Tech & Tools
 
@@ -87,4 +90,8 @@ Smart-contract auditing · Web & API security · Bitcoin ecosystem · BRC-20 · 
 
 <p align="center">
   <a href="https://x.com/basedcrrypto"><img src="https://img.shields.io/badge/X-@basedcrrypto-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @basedcrrypto" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Footer wave" width="100%" />
 </p>
