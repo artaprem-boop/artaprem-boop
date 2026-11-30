@@ -18,7 +18,6 @@ Security researcher and builder — I hunt bugs in Bitcoin-ecosystem code and bu
 
 ## 🐶 Building
 
-- **AIWO (AI Woof)** — a Dogecoin DRC-20 token (21M supply) with a live website, wallet and inscribe tool: [aidoge.my.id](https://aidoge.my.id)
 - **Doge Wallet** — a standalone, generic Dogecoin web wallet: [doge-wallet-chi.vercel.app](https://doge-wallet-chi.vercel.app)
 - **make.fun** — competing in prediction & build bounties as `@techid`
 
@@ -48,9 +47,8 @@ Security researcher and builder — I hunt bugs in Bitcoin-ecosystem code and bu
 ## 🎓 About
 
 - University student, Indonesia
-- Focus: Bitcoin & Dogecoin, DRC-20 / BRC-20, DLCs, smart-contract and web security
+- Focus: Bitcoin & Dogecoin, BRC-20, DLCs, smart-contract and web security
 
 ## 🔗 Find me
 
 - 𝕏 [@basedcrrypto](https://x.com/basedcrrypto)
-- 🌐 [aidoge.my.id](https://aidoge.my.id)
