@@ -50,6 +50,7 @@ Smart-contract auditing · Web & API security · Bitcoin ecosystem · BRC-20 · 
 
 ## 🐶 Building
 
+- **bug-bounty-methodology** — my hunting method: pinned-commit audits, runnable PoCs, honest severity: [github.com/artaprem-boop/bug-bounty-methodology](https://github.com/artaprem-boop/bug-bounty-methodology)
 - **Doge Wallet** — a standalone, generic Dogecoin web wallet: [doge-wallet-chi.vercel.app](https://doge-wallet-chi.vercel.app)
 - **make.fun** — competing in prediction & build bounties as `@techid`
 
